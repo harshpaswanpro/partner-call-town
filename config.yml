@@ -1,0 +1,9 @@
+# Every number here is a choice. Change it and run "calldesk report".
+seed: 27
+split_month: 8          # learn from check-ins up to this month, check on the later ones
+min_learn: 10           # a property needs this many reviews in the learning months
+min_check: 5            # and this many afterwards, so there is something to check against
+capacities: [50, 100, 250, 500]
+strengths: [5, 10, 15, 20, 30, 40, 60, 90, 140]   # how hard to pull small counts towards the average
+bootstrap: 1000
+town: {houses: 40, calls: 10}
