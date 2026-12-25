@@ -1,0 +1,244 @@
+{
+ "totals": {
+  "reviews": 203787,
+  "properties": 5000,
+  "countries": 120,
+  "score": 8.87,
+  "with_dislike": 123584,
+  "with_call_topic": 34656
+ },
+ "topics": [
+  {
+   "topic": "checkin",
+   "name": "Check-in and keys",
+   "fix": "words",
+   "mentions": 1983,
+   "share": 0.00973,
+   "score_with": 8.02,
+   "score_without": 8.88
+  },
+  {
+   "topic": "find",
+   "name": "Hard to find",
+   "fix": "words",
+   "mentions": 569,
+   "share": 0.00279,
+   "score_with": 8.48,
+   "score_without": 8.87
+  },
+  {
+   "topic": "listing",
+   "name": "Not what was listed",
+   "fix": "words",
+   "mentions": 709,
+   "share": 0.00348,
+   "score_with": 7.68,
+   "score_without": 8.87
+  },
+  {
+   "topic": "charges",
+   "name": "Surprise charges",
+   "fix": "words",
+   "mentions": 1023,
+   "share": 0.00502,
+   "score_with": 7.96,
+   "score_without": 8.88
+  },
+  {
+   "topic": "parking",
+   "name": "Parking",
+   "fix": "words",
+   "mentions": 2959,
+   "share": 0.01452,
+   "score_with": 8.48,
+   "score_without": 8.88
+  },
+  {
+   "topic": "reply",
+   "name": "Slow or no reply",
+   "fix": "routine",
+   "mentions": 242,
+   "share": 0.00119,
+   "score_with": 7.56,
+   "score_without": 8.87
+  },
+  {
+   "topic": "clean",
+   "name": "Cleaning",
+   "fix": "routine",
+   "mentions": 7932,
+   "share": 0.03892,
+   "score_with": 7.63,
+   "score_without": 8.92
+  },
+  {
+   "topic": "noise",
+   "name": "Noise",
+   "fix": "routine",
+   "mentions": 11635,
+   "share": 0.05709,
+   "score_with": 8.12,
+   "score_without": 8.92
+  },
+  {
+   "topic": "breakfast",
+   "name": "Breakfast",
+   "fix": "routine",
+   "mentions": 7232,
+   "share": 0.03549,
+   "score_with": 8.13,
+   "score_without": 8.9
+  },
+  {
+   "topic": "staff",
+   "name": "Staff and service",
+   "fix": "routine",
+   "mentions": 1596,
+   "share": 0.00783,
+   "score_with": 7.67,
+   "score_without": 8.88
+  },
+  {
+   "topic": "wifi",
+   "name": "Wi-Fi",
+   "fix": "routine",
+   "mentions": 3222,
+   "share": 0.01581,
+   "score_with": 8.29,
+   "score_without": 8.88
+  },
+  {
+   "topic": "water",
+   "name": "Shower and hot water",
+   "fix": "money",
+   "mentions": 3474,
+   "share": 0.01705,
+   "score_with": 7.95,
+   "score_without": 8.89
+  },
+  {
+   "topic": "climate",
+   "name": "Heating and cooling",
+   "fix": "money",
+   "mentions": 5125,
+   "share": 0.02515,
+   "score_with": 7.96,
+   "score_without": 8.89
+  },
+  {
+   "topic": "bed",
+   "name": "Beds and pillows",
+   "fix": "money",
+   "mentions": 6476,
+   "share": 0.03178,
+   "score_with": 8.1,
+   "score_without": 8.9
+  },
+  {
+   "topic": "small",
+   "name": "Small rooms",
+   "fix": "money",
+   "mentions": 5878,
+   "share": 0.02884,
+   "score_with": 8.04,
+   "score_without": 8.9
+  },
+  {
+   "topic": "dated",
+   "name": "Old or broken",
+   "fix": "money",
+   "mentions": 6898,
+   "share": 0.03385,
+   "score_with": 7.69,
+   "score_without": 8.91
+  },
+  {
+   "topic": "stairs",
+   "name": "Stairs and lifts",
+   "fix": "money",
+   "mentions": 4008,
+   "share": 0.01967,
+   "score_with": 8.36,
+   "score_without": 8.88
+  }
+ ],
+ "checked_properties": 2786,
+ "later_complaints": 10314,
+ "base": {
+  "checkin": 0.010053,
+  "find": 0.002573,
+  "listing": 0.003518,
+  "charges": 0.005103,
+  "parking": 0.015096,
+  "reply": 0.001193,
+  "clean": 0.038328,
+  "noise": 0.057044,
+  "breakfast": 0.037246,
+  "staff": 0.008391,
+  "wifi": 0.014806
+ },
+ "strength": {
+  "checkin": 90,
+  "find": 140,
+  "listing": 140,
+  "charges": 140,
+  "parking": 30,
+  "reply": 140,
+  "clean": 40,
+  "noise": 30,
+  "breakfast": 30,
+  "staff": 90,
+  "wifi": 40
+ },
+ "script": "noise",
+ "one_topic_each": {
+  "planned": 3724,
+  "busy_script": 3148
+ },
+ "covered": {
+  "50": {
+   "planned": 608,
+   "busy_own": 503,
+   "busy_script": 305,
+   "worst_script": 91
+  },
+  "100": {
+   "planned": 859,
+   "busy_own": 756,
+   "busy_script": 512,
+   "worst_script": 175
+  },
+  "250": {
+   "planned": 1426,
+   "busy_own": 1288,
+   "busy_script": 988,
+   "worst_script": 383
+  },
+  "500": {
+   "planned": 2045,
+   "busy_own": 1897,
+   "busy_script": 1540,
+   "worst_script": 791
+  }
+ },
+ "lead_at_100": {
+  "busy_own": {
+   "low": 26,
+   "high": 190
+  },
+  "busy_script": {
+   "low": 210,
+   "high": 495
+  },
+  "worst_script": {
+   "low": 538,
+   "high": 845
+  }
+ },
+ "hand_check": {
+  "tagged": 110,
+  "right": 101,
+  "untagged": 50,
+  "missed": 9
+ }
+}
