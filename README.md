@@ -1,5 +1,7 @@
 # Partner Call Town
 
+> **Which hotels should you ring this week?** A planned list of 100 calls reaches 859 later complaints. Ringing the worst-rated with one script reaches 175.
+
 **Which hotel partners should an account team ring this week, and what should each call be about?** This project answers that with 203,787 real guest reviews published by Booking.com, and hands the caller a list, a script and a follow-up tracker.
 
 **[Play the ten-call evening](https://harshpaswanpro.github.io/partner-call-town/)** (works on a phone too)
@@ -75,3 +77,5 @@ I redrew the properties 1,000 times to see how much luck matters. At 100 calls, 
 [Booking.com accommodation reviews](https://huggingface.co/datasets/Booking-com/accommodation-reviews), described in [bookingcom/ml-dataset-reviews](https://github.com/bookingcom/ml-dataset-reviews). The licence allows non-commercial use only. This repository holds counts, not review text, and the property numbers are my own.
 
 This is an independent student project, built with AI assistance. It is not connected with Booking.com.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
